@@ -1,0 +1,6 @@
+{
+  "name": "墨阅",
+  "description": "简约纯粹的 RSS 订阅阅读器，支持暗黑模式、分类整理、Markdown 排版与本地离线阅读。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
